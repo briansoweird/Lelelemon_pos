@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -)",
+      "Bash(flutter pub *)",
+      "Bash(flutter analyze *)",
+      "Bash(grep -rn \"publishableKey\\\\|anonKey\" ~/.pub-cache/hosted/pub.dev/supabase_flutter-*/lib/src/supabase.dart 2>/dev/null | head -20)",
+      "Read(//Users/michelleantonio/.pub-cache/hosted/pub.dev/**)",
+      "Bash(flutter test *)",
+      "Bash(supabase --version)",
+      "Skill(run)",
+      "Skill(run:*)",
+      "Bash(flutter config *)"
+    ]
+  }
+}
